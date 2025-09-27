@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Choose One</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f7f7f7;
+      text-align: center;
+      padding: 50px;
+    }
+    h1 {
+      margin-bottom: 30px;
+    }
+    .choices {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      margin-bottom: 30px;
+    }
+    .choice {
+      padding: 15px 25px;
+      background: #ffffff;
+      border: 2px solid #333;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+    .choice:hover {
+      background: #e6e6e6;
+    }
+    #message {
+      font-size: 18px;
+      font-weight: bold;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+  <h1>choose one of these</h1>
+
+  <div class="choices">
+    <div class="choice" onclick="showMessage('Yuki')">Yuki</div>
+    <div class="choice" onclick="showMessage('Chelsea')">Chelsea</div>
+    <div class="choice" onclick="showMessage('Violet')">Violet</div>
+  </div>
+
+  <div id="message">Click a choice to see the message.</div>
+
+  <script>
+    function showMessage(name) {
+      let msg = "";
+      if (name === "Yuki") {
+        msg = "we aint selling white ones";
+      } else if (name === "Chelsea") {
+        msg = "Con lỉa này u know my fav color is blue";
+      } else if (name === "Violet") {
+        msg = "gud choice i oint like big one anyway";
+      }
+      document.getElementById("message").innerText = msg;
+    }
+  </script>
+</body>
+</html>
